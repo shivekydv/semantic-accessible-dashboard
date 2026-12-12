@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RabBoard enterprise dashboard - Employees">
+  <title>Employees | RabBoard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <a class="logo" href="index.html">RabBoard</a>
+  <nav class="top-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="employees.html" aria-current="page">Employees</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-labelledby="side-title">
+  <h2 id="side-title">Quick links</h2>
+  <nav aria-label="Secondary">
+    <ul>
+      <li><a href="index.html#overview">Overview</a></li>
+      <li><a href="employees.html#directory">Directory</a></li>
+      <li><a href="settings.html#profile-form">Profile form</a></li>
+    </ul>
+  </nav>
+</aside>
+<main id="main-content" class="content">
+<h1>Employees</h1>
+<section id="directory" aria-labelledby="dir-h">
+  <h2 id="dir-h">Directory</h2>
+  <div class="table-wrap" role="region" aria-labelledby="tbl-cap" tabindex="0">
+  <table>
+    <caption id="tbl-cap">Team members and their departments</caption>
+    <thead>
+      <tr><th scope="col">Name</th><th scope="col">Department</th><th scope="col">Status</th><th scope="col">Actions</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Aisha Khan</th><td>Engineering</td><td>Active</td><td><button class="btn secondary" data-open-modal="del-modal">Remove</button></td></tr>
+      <tr><th scope="row">Rahul Verma</th><td>Design</td><td>Active</td><td><button class="btn secondary" data-open-modal="del-modal">Remove</button></td></tr>
+      <tr><th scope="row">Sara Ali</th><td>Support</td><td>On leave</td><td><button class="btn secondary" data-open-modal="del-modal">Remove</button></td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="4">Total: 3 employees</td></tr></tfoot>
+  </table>
+  </div>
+</section>
+<dialog id="del-modal" aria-labelledby="del-title" aria-describedby="del-desc">
+  <h2 id="del-title">Remove employee?</h2>
+  <p id="del-desc">This action cannot be undone.</p>
+  <button class="btn" data-close-modal>Confirm</button>
+  <button class="btn secondary" data-close-modal>Cancel</button>
+</dialog>
+</main>
+</div>
+<footer class="site-footer">
+  <p><small>&copy; 2026 RabBoard. Built for RabTech Academy Task 03.</small></p>
+</footer>
+<script src="js/modal.js"></script>
+</body>
+</html>
