@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RabBoard enterprise dashboard - Settings">
+  <title>Settings | RabBoard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <a class="logo" href="index.html">RabBoard</a>
+  <nav class="top-nav" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="employees.html">Employees</a></li>
+      <li><a href="settings.html" aria-current="page">Settings</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-labelledby="side-title">
+  <h2 id="side-title">Quick links</h2>
+  <nav aria-label="Secondary">
+    <ul>
+      <li><a href="index.html#overview">Overview</a></li>
+      <li><a href="employees.html#directory">Directory</a></li>
+      <li><a href="settings.html#profile-form">Profile form</a></li>
+    </ul>
+  </nav>
+</aside>
+<main id="main-content" class="content">
+<h1>Settings</h1>
+<section id="profile-form" aria-labelledby="pf-h">
+  <h2 id="pf-h">Profile form</h2>
+  <form action="#" method="post" novalidate>
+    <fieldset>
+      <legend>Personal information</legend>
+      <div class="field">
+        <label for="fullname">Full name <span aria-hidden="true">*</span></label>
+        <input type="text" id="fullname" name="fullname" required minlength="2" maxlength="60" autocomplete="name" placeholder=" ">
+      </div>
+      <div class="field">
+        <label for="email">Email <span aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-hint" placeholder=" ">
+        <p id="email-hint" class="hint">We never share your email.</p>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9+\- ]{7,15}" autocomplete="tel" aria-describedby="phone-hint" placeholder=" ">
+        <p id="phone-hint" class="hint">Digits, spaces, + or - (7 to 15 characters).</p>
+      </div>
+      <div class="field">
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob" max="2010-12-31">
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Work details</legend>
+      <div class="field">
+        <label for="dept">Department</label>
+        <select id="dept" name="dept" required>
+          <option value="">Select one</option>
+          <option>Engineering</option><option>Design</option><option>Support</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="exp">Years of experience</label>
+        <input type="number" id="exp" name="exp" min="0" max="50" step="1">
+      </div>
+      <div class="field">
+        <label for="bio">Short bio</label>
+        <textarea id="bio" name="bio" rows="3" maxlength="300"></textarea>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Work mode</legend>
+      <div class="inline"><input type="radio" id="m-remote" name="mode" value="remote" checked><label for="m-remote">Remote</label></div>
+      <div class="inline"><input type="radio" id="m-office" name="mode" value="office"><label for="m-office">Office</label></div>
+    </fieldset>
+    <fieldset>
+      <legend>Notifications</legend>
+      <div class="inline"><input type="checkbox" id="n-email" name="notify" value="email" checked><label for="n-email">Email alerts</label></div>
+      <div class="inline"><input type="checkbox" id="n-sms" name="notify" value="sms"><label for="n-sms">SMS alerts</label></div>
+    </fieldset>
+    <button type="submit" class="btn">Save changes</button>
+    <button type="button" class="btn secondary" data-open-modal="help-modal">Help</button>
+  </form>
+</section>
+<dialog id="help-modal" aria-labelledby="help-title">
+  <h2 id="help-title">Form help</h2>
+  <p>Fields marked with an asterisk are required.</p>
+  <button class="btn" data-close-modal>Close</button>
+</dialog>
+</main>
+</div>
+<footer class="site-footer">
+  <p><small>&copy; 2026 RabBoard. Built for RabTech Academy Task 03.</small></p>
+</footer>
+<script src="js/modal.js"></script>
+</body>
+</html>
